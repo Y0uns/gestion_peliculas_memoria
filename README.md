@@ -2,7 +2,7 @@
 
 API REST en Spring Boot para administrar un catálogo de películas y sus comentarios, con almacenamiento en memoria y una suite de pruebas unitarias con reporte de cobertura (JaCoCo).
 
-![Java](https://img.shields.io/badge/Java-17-orange) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3-6DB33F) ![Tests](https://img.shields.io/badge/tests-JUnit%205-25A162) ![Coverage](https://img.shields.io/badge/cobertura-JaCoCo-red)
+![Java](https://img.shields.io/badge/Java-17-orange) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.0-6DB33F) ![Tests](https://img.shields.io/badge/tests-JUnit%205-25A162) ![Coverage](https://img.shields.io/badge/cobertura-JaCoCo-red)
 
 > Este repositorio es un *fork* de un proyecto base de la asignatura (autor original: Sebastian Araya Riquelme). Mi aporte fue la capa de pruebas y la medición de cobertura, descritas abajo.
 
